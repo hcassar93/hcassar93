@@ -4,7 +4,7 @@ Based in Singapore. From Australia and Malta.
 
 FDE at [ElevenLabs](https://elevenlabs.io) — helping businesses build and deploy voice AI.
 
-Previously Co-Founder [Platfio](https://platfio.com) — a platform designed to streamline how software agencies plan, sell, and deliver custom software. Exited. 
+Previously Co-Founder [Platfio](https://platfio.com) — a platform that streamlines how software agencies plan, sell, and deliver custom software. Exited. 
 
 Previously Director at [Ashgrey Digital](https://ashgreydigital.com) (a Platfio subsidiary), a software agency that builds complete digital solutions for businesses.
 
